@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="HESccmGz8hg_dftwj8ynqnFY2fNZpJ9VfKGwo3sAfIE">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Use the Regex Tester — Step-by-Step Guide | SP Regex Tester — SP Siam Ahmed Project</title>
+<meta name="description" content="Learn to test a regex in five steps: type a pattern, add test text, read the matches, try replace, and save test cases. A free SP Siam Ahmed project.">
+<link rel="canonical" href="https://spiamahmed69.github.io/sp-regex-tester/how-to.html">
+<meta name="robots" content="index, follow">
+<meta name="author" content="SP Siam Ahmed">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How to Use the Regex Tester — Step-by-Step Guide | SP Regex Tester — SP Siam Ahmed Project">
+<meta property="og:description" content="Test a regex in five steps: pattern, test text, matches, replace and saved test cases. A Nlith Agency project.">
+<meta property="og:url" content="https://spiamahmed69.github.io/sp-regex-tester/how-to.html">
+<meta property="og:image" content="https://spiamahmed69.github.io/sp-regex-tester/favicon.svg">
+<meta property="og:site_name" content="SP Regex Tester">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="How to Use the Regex Tester — Step-by-Step Guide | SP Regex Tester — SP Siam Ahmed Project">
+<meta name="twitter:description" content="Test a regex in five steps: pattern, test text, matches, replace and saved test cases. A Nlith Agency project.">
+<meta name="theme-color" content="#6D28D9">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "SP Regex Tester", "url": "https://spiamahmed69.github.io/sp-regex-tester/", "description": "Free in-browser regular expression tester: live matching with highlighted results and captured groups, replace, a pattern library, plain-language pattern explanations and saved test cases.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Web browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "SP Siam Ahmed", "jobTitle": "Full Stack Web Developer", "worksFor": {"@type": "Organization", "name": "Nlith Agency", "url": "https://nlith-agency.netlify.app/"}}}, {"@type": "Person", "name": "SP Siam Ahmed", "jobTitle": "Full Stack Web Developer", "worksFor": {"@type": "Organization", "name": "Nlith Agency", "url": "https://nlith-agency.netlify.app/"}}, {"@type": "Organization", "name": "Nlith Agency", "url": "https://nlith-agency.netlify.app/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://spiamahmed69.github.io/sp-regex-tester/"}, {"@type": "ListItem", "position": 2, "name": "How to use", "item": "https://spiamahmed69.github.io/sp-regex-tester/how-to.html"}]}, {"@type": "HowTo", "name": "How to test a regular expression", "step": [{"@type": "HowToStep", "name": "Type a pattern", "text": "Type your regular expression in the pattern box, without slashes. For example, \\d{4}-\\d{2}-\\d{2} finds dates."}, {"@type": "HowToStep", "name": "Add test text", "text": "Type or paste the text you want to test against, or press Load sample text to try the built-in sample."}, {"@type": "HowToStep", "name": "Read the matches", "text": "Matches are highlighted in the text and listed below with their position and captured groups."}, {"@type": "HowToStep", "name": "Try replace", "text": "Enter replacement text and see the replaced output live. Use $1 for group 1 and $& for the whole match."}, {"@type": "HowToStep", "name": "Save a test case", "text": "Save the pattern with test text and the number of matches you expect, then run all your test cases at once."}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">/.*/</span><span><b>SP Regex Tester</b><span>Test · Replace · Explain</span></span></a>
+<nav class="main-nav" aria-label="Main navigation"><a href="index.html">Regex Tester</a><a href="features.html">Features</a><a href="how-to.html" aria-current="page">How to use</a><a href="faq.html">FAQ</a><a href="developer.html">Developer</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap"><div class="hero-grid"><div>
+<p class="eyebrow">How to use · Regex Tester · A Nlith Agency project</p>
+<h1>How to test a regular expression</h1>
+<p class="lead">Five steps, from a blank pattern to a saved test case you can re-run any time.</p>
+</div></div></div></section>
+<div class="wrap">
+<section class="panel"><h2>Step 1 — Type a pattern</h2>
+<p>Type your regular expression in the pattern box, without the slashes. For example, <code>\d{4}-\d{2}-\d{2}</code> finds dates written as year-month-day. Do not wrap it in <code>/.../</code> — the slashes are shown on the page already. Turn on the flags you need: <code>g</code> finds all matches, <code>i</code> ignores upper and lower case, <code>m</code> makes <code>^</code> and <code>$</code> work per line, <code>s</code> lets a dot match line breaks, and <code>u</code> turns on Unicode mode.</p></section>
+<section class="panel"><h2>Step 2 — Add test text</h2>
+<p>Type or paste the text you want to test against in the test text box. If you are just learning, press “Load sample text” — the sample is a short paragraph written for this tool, with emails, a link, a date, a time, a phone number, a colour code and a Taka amount in it.</p></section>
+<section class="panel"><h2>Step 3 — Read the matches</h2>
+<p>Matches are highlighted in amber in the text, and listed below with the exact text that matched, its position (index), and the value of each captured group. If the pattern is invalid, the exact JavaScript error is shown in red — fix the pattern and the results return. If nothing matches, the page says so plainly.</p></section>
+<section class="panel"><h2>Step 4 — Try replace</h2>
+<p>Enter replacement text to see the replaced output live. Use <code>$1</code> to insert the first captured group, <code>$&amp;</code> to insert the whole match, and <code>$$</code> for a literal dollar sign. With the <code>g</code> flag off, only the first match is replaced — the note under the output tells you this.</p></section>
+<section class="panel"><h2>Step 5 — Understand and save</h2>
+<p>Read the “What does this pattern mean?” section to see each part of your pattern explained in plain words. When a pattern works, save it as a test case: give it a name, the pattern, the test text and the number of matches you expect. Press “Run all test cases” any time to check that your patterns still work — each one shows PASS or FAIL.</p></section>
+<section class="panel"><h2>Tips</h2>
+<ul class="tips">
+<li>Start simple. Test <code>\d+</code> first, then add one piece at a time.</li>
+<li>Use the pattern library when you need a common pattern — each one shows an example that matches and one that does not.</li>
+<li>Remember this tool uses JavaScript regex syntax. Patterns from other languages mostly work, but lookarounds and character classes can differ.</li>
+<li>Test cases are stored only in this browser. Clearing your browser data removes them.</li>
+</ul>
+<p class="cta-line"><a class="btn btn-primary" href="index.html">Open the Regex Tester</a></p></section>
+</div>
+
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-grid">
+<div><h3>SP Regex Tester</h3><p>Test regular expressions live, see every match with its groups, replace text, explain any pattern in plain words and save test cases — free, in your browser. Your text never leaves your device.</p></div>
+<div><h3>Explore</h3><ul><li><a href="index.html">Regex Tester</a></li><li><a href="features.html">Features</a></li><li><a href="how-to.html">How to use</a></li><li><a href="faq.html">FAQ</a></li><li><a href="developer.html">Developer</a></li></ul></div>
+<div><h3>Project</h3><ul><li><a href="https://github.com/spiamahmed69/sp-regex-tester">GitHub repository</a></li><li><a href="https://nlith-agency.netlify.app/">Nlith Agency</a></li><li><a href="sitemap.xml">Sitemap</a></li></ul></div>
+</div>
+<p class="credit">Developed by SP Siam Ahmed — Full Stack Web Developer, CEO Nlith Agency. Project by Nlith Agency — <a href="https://nlith-agency.netlify.app/">https://nlith-agency.netlify.app/</a>. Part of the SP Siam Ahmed Projects collection. View the project on GitHub: <a href="https://github.com/spiamahmed69/sp-regex-tester">github.com/spiamahmed69/sp-regex-tester</a>.</p>
+</div></footer>
+<div class="toast" id="toast" role="status"></div>
+</body>
+</html>

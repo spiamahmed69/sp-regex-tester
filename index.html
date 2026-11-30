@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="HESccmGz8hg_dftwj8ynqnFY2fNZpJ9VfKGwo3sAfIE">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Regex Tester — Test &amp; Explain Regular Expressions Online | SP Regex Tester — SP Siam Ahmed Project</title>
+<meta name="description" content="Test regular expressions live, see every match with its groups, replace text and explain any pattern in plain words — free, in your browser. An SP Siam Ahmed project.">
+<link rel="canonical" href="https://spiamahmed69.github.io/sp-regex-tester/">
+<meta name="robots" content="index, follow">
+<meta name="author" content="SP Siam Ahmed">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Regex Tester — Test &amp; Explain Regular Expressions Online | SP Regex Tester — SP Siam Ahmed Project">
+<meta property="og:description" content="Live regex matching with groups, replace, a pattern library, plain-language explanations and saved test cases — free, in your browser. A Nlith Agency project.">
+<meta property="og:url" content="https://spiamahmed69.github.io/sp-regex-tester/">
+<meta property="og:image" content="https://spiamahmed69.github.io/sp-regex-tester/favicon.svg">
+<meta property="og:site_name" content="SP Regex Tester">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Free Regex Tester — Test &amp; Explain Regular Expressions Online | SP Regex Tester — SP Siam Ahmed Project">
+<meta name="twitter:description" content="Live regex matching with groups, replace, a pattern library, plain-language explanations and saved test cases — free, in your browser. A Nlith Agency project.">
+<meta name="theme-color" content="#6D28D9">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "SP Regex Tester", "url": "https://spiamahmed69.github.io/sp-regex-tester/", "description": "Free in-browser regular expression tester: live matching with highlighted results and captured groups, replace, a pattern library, plain-language pattern explanations and saved test cases.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Web browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "SP Siam Ahmed", "jobTitle": "Full Stack Web Developer", "worksFor": {"@type": "Organization", "name": "Nlith Agency", "url": "https://nlith-agency.netlify.app/"}}}, {"@type": "Person", "name": "SP Siam Ahmed", "jobTitle": "Full Stack Web Developer", "worksFor": {"@type": "Organization", "name": "Nlith Agency", "url": "https://nlith-agency.netlify.app/"}}, {"@type": "Organization", "name": "Nlith Agency", "url": "https://nlith-agency.netlify.app/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://spiamahmed69.github.io/sp-regex-tester/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">/.*/</span><span><b>SP Regex Tester</b><span>Test · Replace · Explain</span></span></a>
+<nav class="main-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Regex Tester</a><a href="features.html">Features</a><a href="how-to.html">How to use</a><a href="faq.html">FAQ</a><a href="developer.html">Developer</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap"><div class="hero-grid"><div>
+<p class="eyebrow">Online Tools · Regex · A Nlith Agency project</p>
+<h1>Test a regular expression before you trust it</h1>
+<p class="lead">Type a pattern and some text, and SP Regex Tester shows every match highlighted, with its captured groups, as you type. Replace text, explain any pattern in plain words, and save test cases — all in your browser, using the JavaScript regular expression engine. Nothing you type is uploaded anywhere.</p>
+</div><div class="hero-side"><div class="hero-card" aria-label="Example pattern"><p class="hero-stat"><b>/\d{4}-\d{2}-\d{2}/</b><span>date pattern</span></p><p class="hero-stat"><b>3 matches</b><span>in the sample text</span></p><p class="hero-stat"><b>JavaScript RegExp</b><span>engine used here</span></p><span class="tag">Live results · no sign-up</span></div></div></div></div></section>
+<div class="wrap">
+<div class="notice" id="notice" role="status" hidden></div>
+
+<section class="panel" aria-labelledby="tester-h">
+<h2 id="tester-h">Regex tester</h2>
+<p class="sub">Results update as you type (with a short pause so typing stays smooth). An invalid pattern shows the exact JavaScript error message — the page never crashes.</p>
+<label for="patternInput">Regular expression</label>
+<div class="pattern-wrap"><span class="pattern-slash" aria-hidden="true">/</span><input id="patternInput" class="mono-input" type="text" placeholder="\d{4}-\d{2}-\d{2}" autocomplete="off" spellcheck="false"><span class="pattern-slash" aria-hidden="true">/</span></div>
+<div class="flag-row" role="group" aria-label="Regex flags">
+<label class="flag-chip"><input type="checkbox" id="flag-g" checked> <code>g</code> global</label>
+<label class="flag-chip"><input type="checkbox" id="flag-i"> <code>i</code> ignore case</label>
+<label class="flag-chip"><input type="checkbox" id="flag-m"> <code>m</code> multiline</label>
+<label class="flag-chip"><input type="checkbox" id="flag-s"> <code>s</code> dot-all</label>
+<label class="flag-chip"><input type="checkbox" id="flag-u"> <code>u</code> unicode</label>
+</div>
+<div class="error-box" id="patternError" role="alert" hidden></div>
+<label for="testInput" style="margin-top: 18px;">Test text</label>
+<textarea id="testInput" class="mono-input" rows="7" placeholder="Type or paste the text you want to test against…" spellcheck="false"></textarea>
+<div class="editor-actions">
+<button class="btn" id="loadSampleBtn" type="button">Load sample text</button>
+<button class="btn" id="copyMatchesBtn" type="button">Copy match list</button>
+<button class="btn btn-danger" id="clearAllBtn" type="button">Clear all</button>
+</div>
+<p class="fineprint">Sample text is a short paragraph written for this tool — it is labelled as a sample. Your pattern and text are never sent to a server.</p>
+<h3>Highlighted matches</h3>
+<pre class="highlight-box" id="highlightOutput" aria-label="Test text with matches highlighted">Nothing to show yet — type some test text above.</pre>
+<p class="match-count" id="matchCount" role="status">Type a pattern above to see matches.</p>
+<ol class="match-list" id="matchList"><li class="muted">No pattern yet.</li></ol>
+</section>
+
+<section class="panel" aria-labelledby="replace-h">
+<h2 id="replace-h">Replace</h2>
+<p class="sub">Replace every match (or only the first one, if the g flag is off) with your replacement text. <code>$1</code> inserts group 1, <code>$&amp;</code> inserts the whole match, and <code>$$</code> inserts a literal dollar sign — exactly as JavaScript does.</p>
+<div class="replace-grid">
+<div><label for="replaceInput">Replacement text</label><input id="replaceInput" class="mono-input" type="text" placeholder="Replacement, for example [$1]" autocomplete="off" spellcheck="false"></div>
+<div><h3>Replaced output</h3><pre class="replace-output" id="replaceOutput" aria-label="Text after replacement"></pre>
+<p class="fineprint" id="replaceNote" role="status"></p>
+<button class="btn" id="copyReplaceBtn" type="button">Copy replaced text</button></div>
+</div>
+</section>
+
+<section class="panel" aria-labelledby="library-h">
+<h2 id="library-h">Common patterns library</h2>
+<p class="sub">Fourteen ready-made patterns that actually work. Press “Use this pattern” to load one into the tester above, then try it against the sample text.</p>
+<div class="card-grid" id="libraryGrid"></div>
+</section>
+
+<section class="panel" aria-labelledby="explain-h">
+<h2 id="explain-h">What does this pattern mean?</h2>
+<p class="sub">The current pattern is broken into pieces and explained in plain language. Anything the explainer cannot explain is labelled “Not explained” rather than guessed.</p>
+<ol class="explain-list" id="explainList"><li class="muted">Type a pattern above to see what each part means.</li></ol>
+<h3>Flags that are on</h3>
+<ol class="explain-list" id="flagList"><li class="muted">No flags are on.</li></ol>
+</section>
+
+<section class="panel" aria-labelledby="tests-h">
+<h2 id="tests-h">Saved test cases</h2>
+<p class="sub">Save a pattern with a piece of text and the number of matches you expect. Run them all later and see which pass and which fail. Test cases are stored only in this browser.</p>
+<div class="tc-form">
+<div><label for="tcName">Test case name</label><input id="tcName" type="text" placeholder="For example: Email finds two addresses" autocomplete="off"></div>
+<div><label for="tcPattern">Pattern</label><input id="tcPattern" class="mono-input" type="text" placeholder="[a-z]+@[a-z]+\.com" autocomplete="off" spellcheck="false"></div>
+<div><label for="tcFlags">Flags (g, i, m, s, u — optional)</label><input id="tcFlags" class="mono-input" type="text" placeholder="g" autocomplete="off" spellcheck="false"></div>
+<div><label for="tcExpected">Expected number of matches</label><input id="tcExpected" type="number" min="0" step="1" placeholder="2" autocomplete="off"></div>
+<div class="full"><label for="tcText">Test text</label><input id="tcText" class="mono-input" type="text" placeholder="Text to test the pattern against" autocomplete="off" spellcheck="false"></div>
+</div>
+<div class="btn-row">
+<button class="btn btn-primary" id="addTestCaseBtn" type="button">Save test case</button>
+<button class="btn" id="runTestsBtn" type="button">Run all test cases</button>
+<button class="btn btn-danger" id="clearTestsBtn" type="button">Clear all test cases</button>
+</div>
+<h3 style="margin-top: 20px;">Your test cases</h3>
+<ol class="tc-list" id="testCaseList"><li class="muted">No saved test cases yet. Add one below.</li></ol>
+<h3>Results</h3>
+<ul class="result-list" id="testResults"><li class="muted">Test results will appear here.</li></ul>
+</section>
+</div>
+
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-grid">
+<div><h3>SP Regex Tester</h3><p>Test regular expressions live, see every match with its groups, replace text, explain any pattern in plain words and save test cases — free, in your browser. Your text never leaves your device.</p></div>
+<div><h3>Explore</h3><ul><li><a href="index.html">Regex Tester</a></li><li><a href="features.html">Features</a></li><li><a href="how-to.html">How to use</a></li><li><a href="faq.html">FAQ</a></li><li><a href="developer.html">Developer</a></li></ul></div>
+<div><h3>Project</h3><ul><li><a href="https://github.com/spiamahmed69/sp-regex-tester">GitHub repository</a></li><li><a href="https://nlith-agency.netlify.app/">Nlith Agency</a></li><li><a href="sitemap.xml">Sitemap</a></li></ul></div>
+</div>
+<p class="credit">Developed by SP Siam Ahmed — Full Stack Web Developer, CEO Nlith Agency. Project by Nlith Agency — <a href="https://nlith-agency.netlify.app/">https://nlith-agency.netlify.app/</a>. Part of the SP Siam Ahmed Projects collection. View the project on GitHub: <a href="https://github.com/spiamahmed69/sp-regex-tester">github.com/spiamahmed69/sp-regex-tester</a>.</p>
+</div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/modules/regexlib.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
